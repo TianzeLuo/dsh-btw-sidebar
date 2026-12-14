@@ -20,7 +20,7 @@ dsh plugin --profile web add github:TianzeLuo/dsh-btw-sidebar
 | 项 | 值 |
 | --- | --- |
 | DSH | `>=0.2.2-rc.3`（只写下界） |
-| 验证于 | 0.2.2-rc.3（2026-11-13，49 项离线测试通过） |
+| 验证于 | 0.3.0-rc.2（2026-12-14，49 项离线测试通过）；0.2.2-rc.3 此前验证 |
 | Node | `>=22.5` |
 | 平台 | WSL2 / Linux 已验证；Windows 未在当前版本复测面板交互 |
 | Profile | `web`（依赖原生右侧栏与客户端模块） |

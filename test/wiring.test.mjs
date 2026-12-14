@@ -521,6 +521,11 @@ function fakeClient(options = {}) {
   const sessions = {
     retain(sessionId, retainOptions) {
       assert.equal(typeof retainOptions?.source, 'string')
+      assert.equal(
+        retainOptions?.facets?.conversation,
+        true,
+        '侧聊面板通过自己的 SessionProvider 渲染 Conversation，必须保留 conversation facet',
+      )
       if (options.retainThrows === true) throw new Error('session not found')
       return {
         sessionId,
